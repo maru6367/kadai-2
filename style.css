@@ -1,0 +1,12 @@
+budtton{
+    border:2px soild black;
+
+}
+
+.active{
+ background-color:gray;
+}
+
+.stopped{
+    background-color: aliceblue;
+}
